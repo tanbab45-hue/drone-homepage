@@ -319,6 +319,11 @@ section{scroll-margin-top:calc(var(--header-h) + 12px)}
   transition:transform .8s cubic-bezier(.2,.7,.2,1);
 }
 .pf-card:hover .thumb svg{transform:scale(1.055)}
+.pf-card .thumb img{
+  width:100%;height:100%;display:block;object-fit:cover;
+  transition:transform .8s cubic-bezier(.2,.7,.2,1);
+}
+.pf-card:hover .thumb img{transform:scale(1.055)}
 .thumb::after{
   content:"";position:absolute;inset:0;pointer-events:none;
   background:linear-gradient(180deg,rgba(4,14,24,.05) 40%,rgba(4,14,24,.55) 100%);
@@ -952,52 +957,23 @@ section{scroll-margin-top:calc(var(--header-h) + 12px)}
 
       <!-- 카드 1 : 주택 -->
       <!-- [영상 연결] data-youtube="유튜브ID" 또는 data-video="영상경로" -->
-      <article class="pf-card reveal" data-cat="house" data-type="주택·전원주택" data-region="완도 신지면"
-               data-date="2026.11 촬영" data-length="60초 영상"
-               data-title="완도 신지면 · 바다 조망 전원주택"
-               data-desc="대지 660㎡, 2층 전원주택. 남향 마당과 텃밭, 왕복 2차선 진입로까지 한 번에 담았습니다. 주변에 가린 시야 없이 바다가 열리는 입지를 강조했습니다."
-               data-includes="항공 사진 24장|60초 홍보영상 1편|지붕·마당 상세 컷|진입로 구간 표시"
-               data-youtube="" data-video="">
+      <article class="pf-card reveal" data-cat="video" data-type="중개 홍보영상" data-region="완도"
+               data-date="2026.12 촬영" data-length="32초 영상"
+               data-title="완도샘플 · 완도 드론 항공촬영"
+               data-desc="완도 거리와 상가, 부동산 사무소가 이어지는 구간을 낮게 비행하며 담은 32초 항공 샘플입니다. 건물 배치와 도로 사정, 주차 구획이 한눈에 들어오도록 길게 트래킹했습니다."
+               data-includes="32초 항공 영상 1편|배경음악 포함|4K UHD 원본 촬영|대표 썸네일 1장"
+               data-youtube="" data-video="videos/wando-sample.mp4" data-poster="images/wando-sample-thumb.jpg">
         <div class="thumb">
-          <svg viewBox="0 0 400 250" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
-            <defs>
-              <linearGradient id="t1g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a4a42"/><stop offset="1" stop-color="#0c2830"/></linearGradient>
-              <linearGradient id="t1r" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4f9ff"/><stop offset="1" stop-color="#9db4c9"/></linearGradient>
-              <radialGradient id="t1s" cx=".18" cy=".08" r=".85"><stop offset="0" stop-color="#7ef0c8" stop-opacity=".22"/><stop offset="1" stop-color="#7ef0c8" stop-opacity="0"/></radialGradient>
-            </defs>
-            <rect width="400" height="250" fill="url(#t1g)"/>
-            <rect width="400" height="250" fill="url(#t1s)"/>
-            <path d="M-10 104 L150 66 L300 98 L410 74 V250 H-10Z" fill="#123f3c"/>
-            <path d="M-10 158 L120 134 L260 162 L410 138" stroke="#2a6357" stroke-width="1.2" fill="none" opacity=".85"/>
-            <path d="M-10 208 L140 186 L280 214 L410 190" stroke="#2a6357" stroke-width="1.2" fill="none" opacity=".6"/>
-            <path d="M-20 240 C90 204,150 164,220 122 C280 86,330 62,420 46" stroke="#20323f" stroke-width="26" fill="none" stroke-linecap="round"/>
-            <path d="M-20 240 C90 204,150 164,220 122 C280 86,330 62,420 46" stroke="#4b6376" stroke-width="1.6" stroke-dasharray="10 12" fill="none"/>
-            <path d="M212 136 L246 160 L262 198" stroke="#3a4f5e" stroke-width="9" fill="none" stroke-linecap="round"/>
-            <rect x="245" y="178" width="86" height="52" rx="3" fill="#05161f" opacity=".55"/>
-            <rect x="236" y="168" width="86" height="52" rx="3" fill="url(#t1r)"/>
-            <path d="M236 194 H322" stroke="#8aa1b8" stroke-width="1.4"/>
-            <rect x="258" y="182" width="16" height="10" rx="1.5" fill="#3f6d8c"/>
-            <rect x="292" y="182" width="16" height="10" rx="1.5" fill="#3f6d8c"/>
-            <rect x="272" y="202" width="14" height="18" rx="1.5" fill="#41637f"/>
-            <rect x="330" y="192" width="30" height="21" rx="2" fill="#c8d8e6" opacity=".82"/>
-            <g fill="#2f8f6d" opacity=".9">
-              <circle cx="196" cy="206" r="9"/><circle cx="210" cy="196" r="6.5"/><circle cx="182" cy="192" r="5.5"/>
-              <circle cx="352" cy="152" r="7"/><circle cx="362" cy="164" r="5"/>
-              <circle cx="120" cy="92" r="6" opacity=".7"/><circle cx="132" cy="84" r="4.5" opacity=".7"/>
-            </g>
-            <g fill="#57d3a5" opacity=".55"><circle cx="196" cy="206" r="3.6"/><circle cx="352" cy="152" r="3"/></g>
-            <path d="M206 140 L336 158 L340 216 L212 200 Z" stroke="#2ee6a8" stroke-width="1.4" stroke-dasharray="6 5" fill="none" opacity=".9"/>
-            <circle cx="206" cy="140" r="2.6" fill="#2ee6a8"/><circle cx="336" cy="158" r="2.6" fill="#2ee6a8"/>
-          </svg>
-          <span class="p-badge">주택 · 전원주택</span>
-          <span class="thumb-tag">대지 660㎡ · 남향 마당</span>
-          <button class="pf-hit" type="button" aria-label="완도 신지면 바다 조망 전원주택 상세 보기"></button>
+          <img src="images/wando-sample-thumb.jpg" alt="완도샘플 드론 항공촬영" style="width:100%;height:100%;object-fit:cover;display:block;">
+          <span class="p-badge is-video">중개 홍보영상</span>
+          <span class="thumb-tag">완도 · 건물 배치와 도로</span>
+          <button class="pf-hit" type="button" aria-label="완도샘플 드론 항공촬영 상세 보기"></button>
         </div>
         <div class="p-body">
-          <h3>완도 신지면 · 바다 조망 전원주택</h3>
-          <p>남향 마당과 텃밭, 진입로까지 한 번에. 조망이 열리는 입지를 강조한 컷 구성.</p>
+          <h3>완도샘플</h3>
+          <p>완도 거리를 낮게 비행한 32초 항공 샘플. 실제 촬영 원본에 배경음악을 입혔습니다.</p>
           <div class="p-foot">
-            <span>완도 신지면 · 2026.11</span>
+            <span>완도 · 2026.12</span>
             <span class="more">상세 보기
               <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
             </span>
@@ -1721,6 +1697,7 @@ section{scroll-margin-top:calc(var(--header-h) + 12px)}
       video.controls = true;
       video.playsInline = true;
       video.preload = 'metadata';
+      if (d.poster) video.poster = d.poster;
       mMedia.appendChild(video);
       mMedia.classList.add('has-embed');
     } else {
